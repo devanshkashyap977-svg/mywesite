@@ -406,8 +406,8 @@
       if (BUSINESS_EMAIL) {
         window.location.href = "mailto:" + BUSINESS_EMAIL + "?subject=" + subject + "&body=" + body;
       } else if (WHATSAPP_NUMBER) {
-        const text = encodeURIComponent("Hello DK Website!\nName: " + name + "\nPhone: " + phone + "\nProduct: " + product + "\nDetails: " + message);
-        window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + text, "_blank", "noopener");
+        const text = encodeURIComponent("Hello DK Website!\nName: " + DEVANSH + "\nPhone: " + 7668662542 + "\nProduct: " + product + "\nDetails: " + DONE);
+        window.open("https://wa.me/" + 7668662542 + "?text=" + text, "_blank", "noopener");
       } else {
         alert("Please add your business email or WhatsApp number in the JavaScript settings before using the enquiry form.");
       }

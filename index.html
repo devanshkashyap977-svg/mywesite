@@ -151,7 +151,6 @@
         <a href="#home">Home</a>
         <a href="#products">Products</a>
         <a href="#about">About</a>
-        <a href="#gallery">Our Work</a>
         <a href="#process">How We Work</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -224,56 +223,6 @@
       </div>
     </section>
 
-
-    <section id="gallery" class="about">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Our real work</span>
-          <h2>Our Work Gallery</h2>
-          <p>Yahan hamare banaye hue original gates, windows, furniture aur custom steel products ki photos aur videos dekhein.</p>
-        </div>
-        <div class="products">
-          <article class="product-card">
-            <div class="product-image"><img src="images/gate-1.jpg" alt="DK Website ka banaya hua steel gate" loading="lazy"></div>
-            <div class="product-body"><h3>Steel Gate Project</h3><p>Apne gate ki photo ko images/gate-1.jpg naam se upload karein.</p></div>
-          </article>
-          <article class="product-card">
-            <div class="product-image"><img src="images/window-1.jpg" alt="DK Website ka banaya hua steel window" loading="lazy"></div>
-            <div class="product-body"><h3>Window & Grill Project</h3><p>Apni window/grill ki photo ko images/window-1.jpg naam se upload karein.</p></div>
-          </article>
-          <article class="product-card">
-            <div class="product-image"><img src="images/furniture-1.jpg" alt="DK Website ka banaya hua iron furniture" loading="lazy"></div>
-            <div class="product-body"><h3>Table & Chair Project</h3><p>Furniture ki photo ko images/furniture-1.jpg naam se upload karein.</p></div>
-          </article>
-        </div>
-        <div class="section-head" style="margin-top:48px">
-          <span class="eyebrow">Watch our work</span>
-          <h2>Project Videos</h2>
-          <p>Fabrication process aur completed projects ki videos yahan dikhengi.</p>
-        </div>
-        <div class="products">
-          <article class="product-card">
-            <div class="product-image">
-              <video controls preload="metadata" style="width:100%;height:100%;object-fit:cover;background:#111">
-                <source src="videos/workshop-1.mp4" type="video/mp4">
-                Your browser does not support video playback.
-              </video>
-            </div>
-            <div class="product-body"><h3>Workshop / Fabrication Video</h3><p>Apni video ko videos/workshop-1.mp4 naam se upload karein.</p></div>
-          </article>
-          <article class="product-card">
-            <div class="product-image">
-              <video controls preload="metadata" style="width:100%;height:100%;object-fit:cover;background:#111">
-                <source src="videos/completed-project-1.mp4" type="video/mp4">
-                Your browser does not support video playback.
-              </video>
-            </div>
-            <div class="product-body"><h3>Completed Project Video</h3><p>Apni video ko videos/completed-project-1.mp4 naam se upload karein.</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="about" id="about">
       <div class="container about-grid">
         <div class="about-photo" role="img" aria-label="Metal fabrication workshop"></div>
@@ -326,10 +275,11 @@
           <div class="contact-info">
             <span class="eyebrow">Contact DK</span>
             <h2>Let's build something strong.</h2>
-            <p>Gates, windows, furniture ya custom steel work ke liye Saharanpur, Uttar Pradesh se apni requirement share karein.</p>
-            <div class="info-row"><span class="info-icon">✉</span><div><strong>Email</strong><br><span>dk@gmail.com</span></div></div>
-            <div class="info-row"><span class="info-icon">☎</span><div><strong>Phone / WhatsApp</strong><br><span>+91 00000000</span></div></div>
-            <div class="info-row"><span class="info-icon">⌖</span><div><strong>Location</strong><br><span>Saharanpur, Uttar Pradesh, India</span></div></div>
+            <p>Gates, windows, furniture ya custom steel work ke liye apni requirement share karein.</p>
+            <div class="info-row"><span class="info-icon">✉</span><div><strong>Email</strong><br><a href="mailto:devanshkashyap977@gmail.com">devanshkashyap977@gmail.com</a></div></div>
+            <div class="info-row"><span class="info-icon">☎</span><div><strong>Phone</strong><br><a href="tel:+917668662542">7668662542</a></div></div>
+            <div class="info-row"><span class="info-icon">◉</span><div><strong>WhatsApp</strong><br><a href="https://wa.me/917668662542" target="_blank" rel="noopener">7668662542 — Chat on WhatsApp</a></div></div>
+            <div class="info-row"><span class="info-icon">⌖</span><div><strong>Location</strong><br><span>Apna business address yahan add karein</span></div></div>
           </div>
           <form class="contact-form" id="contactForm">
             <div class="field"><label for="customerName">Your Name</label><input id="customerName" name="name" placeholder="Enter your name" required></div>
@@ -337,7 +287,7 @@
             <div class="field"><label for="customerProduct">Product Required</label><input id="customerProduct" name="product" placeholder="e.g. Main gate, window, table"></div>
             <div class="field"><label for="customerMessage">Project Details</label><textarea id="customerMessage" name="message" placeholder="Size, design, quantity, location or any other details..." required></textarea></div>
             <button class="btn" type="submit">Prepare Enquiry Email →</button>
-            <p class="form-note">Note: Email draft kholne ke liye neeche JavaScript mein apna business email set karna zaroori hai.</p>
+            <p class="form-note">Submit karne par aapke email app mein DK Website ke liye enquiry draft khul jayega.</p>
           </form>
         </div>
       </div>
@@ -347,7 +297,7 @@
   <footer>
     <div class="container footer-inner">
       <span>© <span id="year"></span> <strong>DK Website</strong>. All rights reserved.</span>
-      <span>Steel & Iron Fabrication • Saharanpur, Uttar Pradesh</span>
+      <span>Steel & Iron Fabrication • Custom Products</span>
     </div>
   </footer>
 
@@ -355,8 +305,8 @@
 
   <script>
     // CUSTOMIZE THESE TWO VALUES BEFORE PUBLISHING:
-    const BUSINESS_EMAIL = ""; // Example: "yourname@gmail.com"
-    const WHATSAPP_NUMBER = ""; // Example: "919876543210" (country code, no + or spaces)
+    const BUSINESS_EMAIL = "devanshkashyap977@gmail.com";
+    const WHATSAPP_NUMBER = "917668662542"; // India country code +91, no + or spaces
 
     const menuBtn = document.getElementById("menuBtn");
     const navLinks = document.getElementById("navLinks");
@@ -406,10 +356,10 @@
       if (BUSINESS_EMAIL) {
         window.location.href = "mailto:" + BUSINESS_EMAIL + "?subject=" + subject + "&body=" + body;
       } else if (WHATSAPP_NUMBER) {
-        const text = encodeURIComponent("Hello DK Website!\nName: " + DEVANSH + "\nPhone: " + 7668662542 + "\nProduct: " + product + "\nDetails: " + DONE);
-        window.open("https://wa.me/" + 7668662542 + "?text=" + text, "_blank", "noopener");
+        const text = encodeURIComponent("Hello DK Website!\nName: " + name + "\nPhone: " + phone + "\nProduct: " + product + "\nDetails: " + message);
+        window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + text, "_blank", "noopener");
       } else {
-        alert("Please add your business email or WhatsApp number in the JavaScript settings before using the enquiry form.");
+        alert("Email app open nahi ho pa raha. Kripya email address check karein.");
       }
     });
   </script>
